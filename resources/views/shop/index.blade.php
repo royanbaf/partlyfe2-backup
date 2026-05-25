@@ -202,7 +202,11 @@
             </div>
         </div>
         <div class="max-w-6xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] text-gray-600">
+<<<<<<< HEAD
             <div>©️ 2026 PartLyfe Core System. Built by Lennard Lucius Huang. All rights reserved.</div>
+=======
+            <div>© 2026 PartLyfe Core System. Built by Lennard Lucius Huang. All rights reserved.</div>
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
             <div class="mt-2 sm:mt-0">Surabaya, Indonesia</div>
         </div>
     </footer>

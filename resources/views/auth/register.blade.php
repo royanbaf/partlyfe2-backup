@@ -1,6 +1,13 @@
 <x-guest-layout>
+<<<<<<< HEAD
     <div class="max-w-4xl w-full grid grid-cols-1 md:grid-cols-12 bg-white rounded-[24px] shadow-xl shadow-gray-200/40 overflow-hidden border border-gray-100 font-sans">
         
+=======
+    <!-- Card Utama Split-Screen (Sesuai Struktur Foto) -->
+    <div class="max-w-4xl w-full grid grid-cols-1 md:grid-cols-12 bg-white rounded-[24px] shadow-xl shadow-gray-200/40 overflow-hidden border border-gray-100 font-sans animate-fade-in">
+        
+        <!-- SISI KIRI: Visual Branding Area (Konsisten dengan Login) -->
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
         <div class="md:col-span-5 bg-[#121212] p-10 flex flex-col justify-between relative overflow-hidden text-white min-h-[280px] md:min-h-full">
             <div class="absolute inset-0 opacity-5 bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:40px_40px]"></div>
             
@@ -22,20 +29,37 @@
             </div>
         </div>
 
+<<<<<<< HEAD
         <div class="md:col-span-7 p-8 sm:p-12 flex flex-col justify-center bg-white">
+=======
+        <!-- SISI KANAN: Form Registrasi Area -->
+        <div class="md:col-span-7 p-8 sm:p-12 flex flex-col justify-center bg-white">
+            
+            <!-- Link Navigasi Atas -->
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
             <div class="text-right text-xs text-gray-400 mb-8 font-medium">
                 Sudah memiliki akun? 
                 <a href="{{ route('login') }}" class="text-[#c5a880] hover:text-[#b0926a] font-semibold ml-1 transition-colors">Masuk</a>
             </div>
 
+<<<<<<< HEAD
             <div class="mb-8">
                 <h2 class="text-2xl font-bold tracking-tight text-gray-900">Buat Akun Baru</h2>
+=======
+            <!-- Judul Form -->
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold tracking-tight text-gray-900">Buat Akun Akun</h2>
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
                 <p class="text-xs text-gray-400 mt-1.5 font-light">Bergabunglah untuk mendapatkan kemudahan manajemen komponen dan katalog berkualitas tinggi.</p>
             </div>
 
             <form method="POST" action="{{ route('register') }}" class="space-y-4">
                 @csrf
 
+<<<<<<< HEAD
+=======
+                <!-- Full Name -->
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
                 <div class="space-y-1.5">
                     <label for="name" class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Nama Lengkap</label>
                     <input id="name" type="text" name="name" :value="old('name')" required autofocus autocomplete="name" 
@@ -44,6 +68,10 @@
                     <x-input-error :messages="$errors->get('name')" class="text-xs text-rose-500 mt-1" />
                 </div>
 
+<<<<<<< HEAD
+=======
+                <!-- Email Address -->
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
                 <div class="space-y-1.5">
                     <label for="email" class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Email Address</label>
                     <input id="email" type="email" name="email" :value="old('email')" required autocomplete="username" 
@@ -52,6 +80,10 @@
                     <x-input-error :messages="$errors->get('email')" class="text-xs text-rose-500 mt-1" />
                 </div>
 
+<<<<<<< HEAD
+=======
+                <!-- Password -->
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
                 <div class="space-y-1.5">
                     <label for="password" class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Password</label>
                     <input id="password" type="password" name="password" required autocomplete="new-password" 
@@ -60,6 +92,10 @@
                     <x-input-error :messages="$errors->get('password')" class="text-xs text-rose-500 mt-1" />
                 </div>
 
+<<<<<<< HEAD
+=======
+                <!-- Confirm Password -->
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
                 <div class="space-y-1.5">
                     <label for="password_confirmation" class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Konfirmasi Password</label>
                     <input id="password_confirmation" type="password" name="password_confirmation" required autocomplete="new-password" 
@@ -68,6 +104,10 @@
                     <x-input-error :messages="$errors->get('password_confirmation')" class="text-xs text-rose-500 mt-1" />
                 </div>
 
+<<<<<<< HEAD
+=======
+                <!-- Tombol Submit Registrasi -->
+>>>>>>> e2f5c52ec8743a1df54e6164331f2b68b131a208
                 <div class="pt-4">
                     <button type="submit" class="px-8 py-3.5 text-xs font-semibold uppercase tracking-widest text-white bg-gray-900 hover:bg-[#c5a880] transition-colors duration-300 rounded-xl shadow-md shadow-gray-900/10">
                         Sign Up
